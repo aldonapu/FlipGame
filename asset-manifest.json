@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/FlipGame/static/css/main.13d570be.css",
+    "main.js": "/FlipGame/static/js/main.25d768f6.js",
+    "static/js/453.2ec7604c.chunk.js": "/FlipGame/static/js/453.2ec7604c.chunk.js",
+    "static/media/InterVariable-Italic.woff2": "/FlipGame/static/media/InterVariable-Italic.e295f70fe3e2df296c7b.woff2",
+    "static/media/InterVariable.woff2": "/FlipGame/static/media/InterVariable.a0e477f2f1f9d2376fde.woff2",
+    "index.html": "/FlipGame/index.html",
+    "main.13d570be.css.map": "/FlipGame/static/css/main.13d570be.css.map",
+    "main.25d768f6.js.map": "/FlipGame/static/js/main.25d768f6.js.map",
+    "453.2ec7604c.chunk.js.map": "/FlipGame/static/js/453.2ec7604c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.13d570be.css",
+    "static/js/main.25d768f6.js"
+  ]
+}
