@@ -1,0 +1,100 @@
+.Maincontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #111;
+    min-height: 100vh;
+    span{
+        font-weight: bold;
+        font-size: 2rem;
+        color: white;
+    }
+   
+
+   .inputarea{
+    margin-top: 1rem;
+    display: flex;
+   gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    .reset{
+        span{
+
+            font-size: 1rem !important;
+        }
+    }
+   }
+    .card{
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1rem;
+        margin-top: 1rem;
+        
+    @media (max-width: 1024px) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    
+    @media (max-width: 768px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    
+    @media (max-width: 480px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .gambar {
+        position: relative;
+        padding: 4px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #111;
+        cursor: pointer;
+    }
+
+    .back-card{
+        height: 120px;
+        width: 120px;
+        background-color: white;
+    }
+
+    .gambar::before {
+        content: "";
+        position: absolute;
+        inset: -100%;
+        background: conic-gradient(
+            transparent,
+            #00ffff,
+            #ff00ff,
+            #00ffff
+        );
+        animation: rotateBorder 3s linear infinite;
+    }
+
+    .gambar::after {
+        content: "";
+        position: absolute;
+        inset: 3px;
+        background: white;
+        border-radius: 10px;
+        z-index: 1;
+    }
+
+    .gambar img {
+        position: relative;
+        z-index: 2;
+        width: 120px;
+        height: 120px;
+        object-fit: contain;
+    }
+
+    @keyframes rotateBorder {
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+    }
+    
+}
+
